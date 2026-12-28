@@ -1,0 +1,15 @@
+﻿dbo,SalesOrderDetails,292
+dbo,SalesOrders,130
+dbo,Shipments,109
+dbo,PurchaseOrderDetails,101
+dbo,Inventory,90
+dbo,Payments,89
+dbo,Products,60
+dbo,Customers,50
+dbo,PurchaseOrders,40
+dbo,Employees,30
+dbo,Suppliers,20
+dbo,Countries,20
+dbo,Categories,10
+dbo,Departments,6
+dbo,Warehouses,3
