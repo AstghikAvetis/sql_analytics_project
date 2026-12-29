@@ -60,8 +60,7 @@ flowchart TB
 
 ## Status
 - **Completed:** `SparePartsExport` load (15 tables, ~1,050 rows), data profiling outputs, `mart` layer objects, analytics queries (`Q01`–`Q07`, including `Q06` Air to Kenya = 9.5 days), `DQ01`–`DQ08` checks (0 bad rows), `tSQLt` unit tests (`tests/unit/test_mart.sql`, 2 of 2 passed), and core documentation (`docs/01`–`11`, `docs/10-test-plan.md`).
-- **Remaining / In progress:** Add `.github/workflows/ci-build.yml` (required for beginner submissions) and trigger the first GitHub Actions build run; dashboards (`reports/dashboards`) are not yet included in the archive.
-
+- **Completed:** GitHub Actions build passing and Power BI dashboard in `reports/dashboards`.
 
 ## Author
 
